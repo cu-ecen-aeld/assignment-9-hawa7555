@@ -10,7 +10,7 @@
 
 #TODO: Fill up the contents below in order to reference your assignment 3 git contents
 
-AESD_ASSIGNMENTS_VERSION = 'dd662d4e1b5cd55ee5e868ecc7a09f71b6a46f62'
+AESD_ASSIGNMENTS_VERSION = '6dc54aee339a58146fe7b5946434b694a2b8b824'
 
 # Note: Be sure to reference the *ssh* repository URL here (not https) to work properly
 
